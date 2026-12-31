@@ -1,6 +1,6 @@
 // Shop settings. This is the only code file you should need to edit.
 const SHOP = {
-  name: "JANKOFamily",
+  name: "JANKOFAMILY",
 
   // The long ID in your Google Sheet link, between /d/ and /edit
   sheetId: "18I9ziUVPKT5g3JJK_lrBEnhtLhvJxhIjSH4-2s6DlCA",
